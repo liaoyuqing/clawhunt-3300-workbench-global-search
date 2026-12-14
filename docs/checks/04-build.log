@@ -1,0 +1,14 @@
+﻿
+> clawhunt-3300-global-search@1.0.0 build
+> tsc -b && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 5371 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.46 kB │ gzip:   0.36 kB
+dist/assets/index-n7dgjzid.css   154.28 kB │ gzip:  17.31 kB
+dist/assets/browser-7MdOnNKp.js  311.83 kB │ gzip: 104.24 kB
+dist/assets/index-CjzFZuz_.js    489.91 kB │ gzip: 150.52 kB
+✓ built in 1m 4s

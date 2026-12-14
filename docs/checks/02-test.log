@@ -1,0 +1,84 @@
+﻿
+> clawhunt-3300-global-search@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt/delivery/work/3300
+
+ ✓ tests/ac3-source-scan.test.ts (3 tests) 18ms
+ ✓ tests/ac5-recent.test.ts (4 tests) 18ms
+ ✓ tests/page-provider.test.ts (4 tests) 15ms
+ ✓ tests/ac3-highlight.test.tsx (5 tests) 117ms
+node.exe : stderr | tests/ac2-min-chars.test.tsx > AC2：输入 1 个字时不发请求 > 单字符 企 触发后等待 1 秒仍无请求
+所在位置 行:1 字符: 1
++ & "E:\nodejs/node.exe" "E:\nodejs/node_modules/npm/bin/npm-cli.js" te ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | tests/...企 触发后等待 1 秒仍无请求:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | tests/dropdown-states.test.tsx > 下拉三态、分组上限、本地源合并与快捷键 > 加载中显示 loading 状态
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | tests/ac1-cancel.test.tsx > AC1：连续 3 次输入只有最后一次请求未被取消 > 三次输入各触发一次请求，前两次 AbortSignal 已中止，第三次完成
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | tests/ac4-keyboard.test.tsx > AC4：上下键与回车选中并跳转 > ArrowDown 逐条下移、ArrowUp 回退，Enter 跳到该结果 url
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ tests/ac2-min-chars.test.tsx (3 tests) 571ms
+   ✓ AC2：输入 1 个字时不发请求 > 输入第 2 个字符后才发请求 374ms
+ ✓ tests/ac1-cancel.test.tsx (2 tests) 641ms
+   ✓ AC1：连续 3 次输入只有最后一次请求未被取消 > 三次输入各触发一次请求，前两次 AbortSignal 已中止，第三次完成 581ms
+ ✓ tests/ac4-keyboard.test.tsx (3 tests) 789ms
+   ✓ AC4：上下键与回车选中并跳转 > ArrowDown 逐条下移、ArrowUp 回退，Enter 跳到该结果 url 592ms
+stderr | tests/msw-integration.test.tsx > MSW mock 端到端 > 顶栏搜索走 GET /api/search 并渲染分组结果
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ tests/dropdown-states.test.tsx (7 tests) 1131ms
+   ✓ 下拉三态、分组上限、本地源合并与快捷键 > 加载中显示 loading 状态 575ms
+ ✓ tests/msw-integration.test.tsx (2 tests) 1554ms
+   ✓ MSW mock 端到端 > 顶栏搜索走 GET /api/search 并渲染分组结果 1119ms
+   ✓ MSW mock 端到端 > 结果页通过同一 handler 拿到分页数据 425ms
+stderr | tests/results-page.test.tsx > 搜索结果页：分标签页与分页 > 按类型分标签页、每页 10 条、可翻页
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ tests/results-page.test.tsx (3 tests) 892ms
+   ✓ 搜索结果页：分标签页与分页 > 按类型分标签页、每页 10 条、可翻页 711ms
+
+ Test Files  10 passed (10)
+      Tests  36 passed (36)
+   Start at  09:59:30
+   Duration  57.70s (transform 14.57s, setup 10.94s, collect 255.26s, tests 5.75s, environment 39.31s, prepare 3.33s)
+

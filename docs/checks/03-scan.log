@@ -1,0 +1,7 @@
+﻿
+> clawhunt-3300-global-search@1.0.0 check:no-dsh
+> node scripts/scan-dangerous-html.mjs
+
+NEEDLE=dangerouslySet<...>InnerHTML (assembled at runtime)
+SCAN_FILES=38 HITS=0
+RESULT: PASS
